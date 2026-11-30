@@ -1,0 +1,218 @@
+// ============================================================
+// Zed settings — ~/.config/zed/settings.json
+// Docs: https://zed.dev/docs/configuring-zed
+// Palette: "zed: open default settings" to see all defaults
+// ============================================================
+{
+  // ── AI / Agents ─────────────────────────────────────────
+  // External LLM providers (OpenAI-compatible) + built-in agent config
+  "accessible_mode": false,
+  "disable_ai": true,
+  "edit_predictions": {
+    "provider": "ollama",
+  },
+  "agent_servers": {
+    "cursor": {
+      "type": "registry",
+    },
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+  "agent": {
+    "threads_sidebar": {
+      "position": "right",
+    },
+    "button": false, // hide the agent button in the status bar
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+
+  // ── LSP / Languages ─────────────────────────────────────
+  "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+      },
+      "enable_lsp_tasks": true,
+    },
+  },
+  "lsp_document_colors": "background", // show CSS/etc. colors inline
+  "code_lens": "off",
+  "inlay_hints": {
+    "show_parameter_hints": true,
+    "show_other_hints": true,
+    "show_value_hints": true,
+    "show_type_hints": true,
+    "show_background": false,
+    "enabled": false, // hints disabled globally despite the trues above
+  },
+
+  // ── Fonts & text rendering ──────────────────────────────
+  // This is where the blurriness lives: family, weight, size, line-height,
+  // and the rendering mode (subpixel/grayscale/platform_default)
+  "buffer_font_family": "Cascadia Code", // code font
+  "buffer_font_size": 11.0,
+  "buffer_font_weight": 400.0, // 400 = normal, well-hinted (avoids in-between weights like 350)
+  "buffer_line_height": "standard", // clean preset instead of a custom float
+  "ui_font_family": "Cascadia Code", // interface font (not the code font)
+  "ui_font_size": 13.0,
+  "ui_font_weight": 400.0,
+  "text_rendering_mode": "grayscale", // disables subpixel (ClearType-style) rendering — revert to "platform_default" if it looks worse on your setup
+
+  // ── Theme & icons ───────────────────────────────────────
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Kaimandres",
+  },
+  "icon_theme": "Material Icon Theme",
+  "theme_overrides": {
+    "One Light": {
+      "elevated_surface.background": "#EEE8D5FF",
+      "surface.background": "#FDF6E3FF",
+      "background": "#EEE8D5FF",
+      "status_bar.background": "#EEE8D5FF",
+      "title_bar.background": "#EEE8D5FF",
+      "toolbar.background": "#FDF6E3FF",
+      "tab_bar.background": "#FDF6E3FF",
+      "tab.inactive_background": "#FDF6E3FF",
+      "tab.active_background": "#FDF6E3FF",
+      "panel.background": "#FDF6E3FF",
+      "panel.focused_border": null,
+      "pane.focused_border": null,
+      "editor.background": "#FDF6E3FF",
+      "editor.gutter.background": "#FDF6E3FF",
+      "editor.subheader.background": "#FDF6E3FF",
+      "editor.highlighted_line.background": "#FDF6E3FF",
+      "terminal.background": "#FDF6E3FF",
+    },
+    "VSCode Dark Polished": {
+      "syntax": {
+        "tag": { "color": "#74ADE8" },
+        "tag.component": { "color": "#4EC9B0" },
+        "tag.component.jsx": { "color": "#4EC9B0" },
+        "type.component": { "color": "#4EC9B0" },
+      },
+    },
+  },
+
+  // ── Editor behavior ─────────────────────────────────────
+  "format_on_save": "on",
+  "tab_size": 2,
+  "cursor_shape": "bar",
+  "scroll_beyond_last_line": "vertical_scroll_margin",
+  "base_keymap": "JetBrains",
+  "cli_default_open_behavior": "existing_window",
+  "use_system_window_tabs": false,
+  "preview_tabs": {
+    "enabled": true,
+  },
+
+  // ── Git ─────────────────────────────────────────────────
+  "git": {
+    "blame": {
+      "show_avatar": true,
+    },
+    "inline_blame": {
+      "enabled": false,
+    },
+  },
+
+  // ── Integrated terminal ─────────────────────────────────
+  "terminal": {
+    "font_family": "Cascadia Code",
+    "font_size": 14.0,
+    "font_weight": 450.0,
+    "button": false,
+  },
+
+  // ── Tab bar ──────────────────────────────────────────────
+  "tab_bar": {
+    "show": true,
+    "show_nav_history_buttons": false,
+  },
+  "tabs": {
+    "close_position": "right",
+  },
+
+  // ── Title bar ────────────────────────────────────────────
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_status_icon": true,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": false,
+    "show_onboarding_banner": false,
+    "show_project_items": true,
+    "show_branch_name": true,
+  },
+
+  // ── Status bar (bottom) ─────────────────────────────────
+  "status_bar": {
+    "cursor_position_button": false,
+    "active_language_button": false,
+  },
+  "debugger": {
+    "button": false,
+  },
+  "search": {
+    "button": false,
+  },
+  "diagnostics": {
+    "button": false,
+  },
+
+  // ── Side panels (project/outline/git/collab/notifications) ─
+  "project_panel": {
+    "diagnostic_badges": false,
+    "bold_folder_labels": false,
+    "indent_size": 20.0,
+    "file_icons": true,
+    "button": false,
+    "dock": "left",
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "git_panel": {
+    "button": false,
+    "dock": "left",
+    "tree_view": false,
+  },
+
+  // ── General layout ──────────────────────────────────────
+  "bottom_dock_layout": "contained",
+  "active_pane_modifiers": {
+    "border_size": 0.0,
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false,
+    "code_actions": false,
+  },
+  "scrollbar": {
+    "show": "never",
+  },
+  "minimap": {
+    "show": "never",
+  },
+}
+
